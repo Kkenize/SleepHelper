@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SleepWell @ BC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header id="navbar" class="navbar"></header>
+
+    <main class="container">
+
+        <!-- Search Bar -->
+        <div id="search-panel" role="search" hidden>
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search featured resources..."
+                aria-label="Search featured resources"
+            >
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Better Sleep, A Healthier You</h1>
+
+                <p>
+                    A student space for relaxation, practical
+                    sleep advice, and support from peers.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="button primary" href="resources.html">
+                        <svg class="icon" aria-hidden="true"><use href="images/icons.svg#play"></use></svg> Explore Resources
+                    </a>
+
+                    <a class="button secondary" href="advice.html">
+                        <svg class="icon" aria-hidden="true"><use href="images/icons.svg#book"></use></svg> Get Sleep Tips
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Features -->
+        <section class="features">
+
+            <a class="feature-card" href="resources.html">
+                <div class="feature-icon purple"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#headphones"></use></svg></div>
+
+                <div class="feature-content">
+                    <h2>Sleep Resources</h2>
+                    <p>Relaxing videos and audio to help you sleep.</p>
+                </div>
+
+                <span class="arrow">›</span>
+            </a>
+
+            <a class="feature-card" href="advice.html">
+                <div class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#book"></use></svg></div>
+
+                <div class="feature-content">
+                    <h2>Sleep Advice</h2>
+                    <p>Evidence-based tips and techniques for better sleep.</p>
+                </div>
+
+                <span class="arrow">›</span>
+            </a>
+
+            <a class="feature-card" href="community.html">
+                <div class="feature-icon green"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#users"></use></svg></div>
+
+                <div class="feature-content">
+                    <h2>Community</h2>
+                    <p>Share experiences, ask questions, and support fellow students.</p>
+                </div>
+
+                <span class="arrow">›</span>
+            </a>
+
+        </section>
+
+        <!-- Featured Resources and Daily Tip -->
+        <section class="homepage-content">
+
+            <!-- Featured Resources -->
+            <div class="featured-section">
+
+                <div class="section-header">
+                    <h2>Featured Resources</h2>
+                    <a href="resources.html">View All →</a>
+                </div>
+
+                <p id="search-status" role="status" class="search-status"></p>
+                <div class="resource-grid">
+
+                    <a class="resource-card"
+                       href="resources.html#nature">
+
+                        <div class="resource-thumbnail nature">
+                            <span class="duration">30:00</span>
+                        </div>
+
+                        <h3>Calming Nature Sounds</h3>
+                        <span class="resource-type audio">
+                            <svg class="icon" aria-hidden="true"><use href="images/icons.svg#headphones"></use></svg> Audio
+                        </span>
+                    </a>
+
+                    <a class="resource-card"
+                       href="resources.html#relaxation">
+
+                        <div class="resource-thumbnail relaxation">
+                            <span class="duration">10:00</span>
+                        </div>
+
+                        <h3>Guided Relaxation</h3>
+                        <span class="resource-type video">
+                            <svg class="icon" aria-hidden="true"><use href="images/icons.svg#play"></use></svg> Video
+                        </span>
+                    </a>
+
+                    <a class="resource-card"
+                       href="resources.html#music">
+
+                        <div class="resource-thumbnail music">
+                            <span class="duration">60:00</span>
+                        </div>
+
+                        <h3>Sleep Music Playlist</h3>
+                        <span class="resource-type audio">
+                            <svg class="icon" aria-hidden="true"><use href="images/icons.svg#headphones"></use></svg> Audio
+                        </span>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Today's Tip -->
+            <aside class="tip-section">
+
+                <div class="tip-card">
+                    <h2><svg class="icon" aria-hidden="true"><use href="images/icons.svg#bulb"></use></svg> Today's Tip</h2>
+
+                    <p id="daily-tip">
+                        Try a 4–7–8 breathing technique:
+                        inhale for 4 seconds, hold for
+                        7 seconds, and exhale for 8 seconds.
+                    </p>
+
+                    <a class="button secondary" href="advice.html">
+                        View More Tips →
+                    </a>
+                    <img class="tip-illustration" src="images/pillow.svg" alt="" width="120" height="100">
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>

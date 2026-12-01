@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100">
+  <path d="M20 42Q17 34 27 37Q55 44 88 34Q100 31 96 42Q90 58 99 76Q102 85 92 84Q56 75 23 86Q12 89 16 79Q24 61 20 42Z" fill="#cbc5f5" stroke="#9a8dce" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M26 45Q54 52 86 42M25 78Q56 69 89 77" fill="none" stroke="#e2ddff" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#6953b2" font-family="Arial,sans-serif" font-weight="bold"><text x="70" y="29" font-size="12">z</text><text x="84" y="21" font-size="16">z</text><text x="99" y="13" font-size="19">Z</text></g>
+</svg>
