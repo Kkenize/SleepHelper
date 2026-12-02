@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Community | SleepWell @ BC</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="community.css">
+</head>
+
+<body>
+
+    <!-- Shared Navigation Bar -->
+    <header id="navbar" class="navbar"></header>
+
+    <main class="container community-page">
+        <div id="community-main-view">
+
+        <!-- Community Banner -->
+        <section class="hero community-hero">
+
+            <div class="hero-content">
+        
+                <h1>Community</h1>
+        
+                <p>
+                    A supportive space to share experiences, ask questions,
+                    and connect with fellow students.
+                </p>
+        
+                <div class="hero-buttons">
+        
+                    <button type="button" class="button primary"
+                            id="start-discussion">
+                        Start a Discussion
+                    </button>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+
+
+        <!-- Community Content -->
+        <div class="community-content">
+
+            <!-- Left Column: Discussion Feed -->
+            <section class="discussion-feed">
+
+                <h2>Discussion Feed</h2>
+            
+                <!-- Discussion Search -->
+                <div class="discussion-search">
+            
+                    <input type="search"
+                           name="discussion"
+                           placeholder="Search discussions..."
+                           aria-label="Search discussions">
+            
+                </div>
+            
+                <!-- Discussion List -->
+                <div class="discussion-list">
+            
+                </div>
+            
+            </section>
+        
+        
+            <!-- Right Column: Community Sidebar -->
+            <aside class="community-sidebar">
+
+                <!-- Popular Topics -->
+                <section class="popular-topics">
+                    <h2>Popular Topics</h2>
+                    <p>Explore discussions by topic.</p>
+            
+                    <div class="topic-list">
+                        <button type="button" class="topic-button active" data-topic="all">
+                            All Topics
+                        </button>
+            
+                        <button type="button" class="topic-button" data-topic="Exam Stress">
+                            Exam Stress
+                        </button>
+            
+                        <button type="button" class="topic-button" data-topic="Bedtime Routines">
+                            Bedtime Routines
+                        </button>
+            
+                        <button type="button" class="topic-button" data-topic="Relaxation Tips">
+                            Relaxation Tips
+                        </button>
+            
+                        <button type="button" class="topic-button" data-topic="Quiet Audio">
+                            Quiet Audio
+                        </button>
+                    </div>
+                </section>
+            
+                <!-- Privacy & Anonymity -->
+                <section class="privacy-section">
+                    <h2>Privacy & Anonymity</h2>
+                
+                    <p>
+                        Your privacy matters. Feel free to share your experiences
+                        without revealing your identity.
+                    </p>
+                
+                    <ul class="privacy-rules">
+                        <li>Posts and replies display an anonymous name.</li>
+                        <li>Avoid sharing personal information.</li>
+                        <li>Respect other students and their experiences.</li>
+                    </ul>
+                
+                    <p class="privacy-note">
+                        This community is for peer support and is not
+                        a substitute for professional care.
+                    </p>
+                </section>
+            
+            </aside>
+        
+        </div>
+
+        </div>
+
+        <!-- Discussion Detail View -->
+        <section id="discussion-detail-view" hidden></section>
+
+    </main>
+    <!-- Start a Discussion Modal -->
+    <div id="discussion-modal" class="discussion-modal" hidden></div>
+
+    <script type="module" src="community.js"></script>
+
+</body>
+</html>

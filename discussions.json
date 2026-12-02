@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "title": "How do you sleep before exams?",
+        "content": "I always feel anxious the night before an exam and have trouble falling asleep. Does anyone have any suggestions?",
+        "topic": "Exam Stress",
+        "author": "Anonymous Student",
+        "time": "2 hours ago",
+        "likes": 8,
+        "replies": [
+            {
+                "id": 1,
+                "author": "Anonymous Student",
+                "content": "Breathing exercises usually help me relax.",
+                "time": "1 hour ago"
+            },
+            {
+                "id": 2,
+                "author": "Anonymous Student",
+                "content": "I try to stop studying an hour before bedtime.",
+                "time": "30 minutes ago"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "What sounds help you fall asleep?",
+        "content": "I have been listening to rain sounds before bed. What other relaxing sounds would you recommend?",
+        "topic": "Quiet Audio",
+        "author": "Anonymous Student",
+        "time": "5 hours ago",
+        "likes": 15,
+        "replies": [
+            {
+                "id": 1,
+                "author": "Anonymous Student",
+                "content": "Ocean sounds work really well for me.",
+                "time": "3 hours ago"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "How to stop overthinking at night?",
+        "content": "I often find myself thinking about assignments and deadlines when I try to sleep. What helps you relax?",
+        "topic": "Relaxation Tips",
+        "author": "Anonymous Student",
+        "time": "1 day ago",
+        "likes": 10,
+        "replies": []
+    }
+]
