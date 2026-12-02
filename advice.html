@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sleep Advice | SleepWell @ BC</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="advice.css" />
+  </head>
+
+  <body>
+    <!-- Shared Navigation Bar -->
+    <header id="navbar" class="navbar"></header>
+
+    <main class="container advice-page">
+      <!-- Main Advice Hub View -->
+      <div id="advice-main-view">
+        <!-- Sleep Advice Hero Banner -->
+        <section class="hero advice-hero">
+          <div class="hero-content">
+            <h1>Sleep Advice</h1>
+
+            <p>
+              Evidence-based strategies and practical routines to help you
+              manage bedtime stress, quiet racing thoughts, and improve sleep
+              quality.
+            </p>
+
+            <div class="hero-buttons">
+              <button type="button" class="button primary" id="read-tips-hero">
+                <svg class="icon" aria-hidden="true">
+                  <use href="images/icons.svg#book"></use>
+                </svg>
+                Read Tips
+              </button>
+
+              <button
+                type="button"
+                class="button secondary"
+                id="view-saved-hero"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"
+                  ></path>
+                </svg>
+                Saved for Later (<span id="saved-count">0</span>)
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Quick Tips Section (Scannable without opening a longer article) -->
+        <section
+          class="quick-tips-section"
+          aria-labelledby="quick-tips-heading"
+        >
+          <div class="section-header">
+            <div>
+              <h2 id="quick-tips-heading">
+                <svg class="icon" aria-hidden="true">
+                  <use href="images/icons.svg#bulb"></use>
+                </svg>
+                Quick Tips
+              </h2>
+              <p class="section-subtitle">
+                Short, credible suggestions you can try tonight without reading
+                a full guide.
+              </p>
+            </div>
+          </div>
+
+          <div id="quick-tips-grid" class="quick-tips-grid"></div>
+        </section>
+
+        <!-- Main Two-Column Advice Layout -->
+        <div class="advice-content">
+          <!-- Left Column: Evidence-Based Articles -->
+          <section class="guides-section" aria-labelledby="guides-heading">
+            <div class="guides-header">
+              <h2 id="guides-heading">Sleep Guides &amp; Strategies</h2>
+              <span
+                id="guides-status"
+                class="guides-status"
+                role="status"
+              ></span>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="advice-search">
+              <input
+                type="search"
+                id="advice-search-input"
+                placeholder="Search guides (e.g., exam stress, breathing, schedule)..."
+                aria-label="Search sleep advice guides"
+              />
+            </div>
+
+            <!-- Guide Cards List -->
+            <div id="advice-list" class="advice-list"></div>
+          </section>
+
+          <!-- Right Column: Sidebar -->
+          <aside class="advice-sidebar">
+            <!-- Topic Filter -->
+            <section class="popular-topics">
+              <h2>Browse by Topic</h2>
+              <p>
+                Filter guides by sleep challenge or revisit bookmarked advice.
+              </p>
+
+              <div class="topic-list">
+                <button
+                  type="button"
+                  class="topic-button active"
+                  data-topic="all"
+                >
+                  All Guides
+                </button>
+                <button type="button" class="topic-button" data-topic="saved">
+                  Saved for Later
+                </button>
+                <button
+                  type="button"
+                  class="topic-button"
+                  data-topic="Bedtime Routines"
+                >
+                  Bedtime Routines
+                </button>
+                <button
+                  type="button"
+                  class="topic-button"
+                  data-topic="Exam Stress"
+                >
+                  Exam Stress
+                </button>
+                <button
+                  type="button"
+                  class="topic-button"
+                  data-topic="Relaxation"
+                >
+                  Relaxation Techniques
+                </button>
+                <button
+                  type="button"
+                  class="topic-button"
+                  data-topic="Sleep Habits"
+                >
+                  Sleep Habits &amp; Schedule
+                </button>
+                <button type="button" class="topic-button" data-topic="Support">
+                  Professional Support
+                </button>
+              </div>
+            </section>
+
+            <!-- Credible Sources Info Box -->
+            <section class="credibility-section">
+              <h2>Why Credible Sources Matter</h2>
+
+              <p>
+                Online sleep hacks can be conflicting or unhelpful. Every guide
+                here is grounded in established clinical and academic sleep
+                health organizations:
+              </p>
+
+              <ul class="credibility-list">
+                <li>American Academy of Sleep Medicine (AASM)</li>
+                <li>Centers for Disease Control and Prevention (CDC)</li>
+                <li>NIH National Heart, Lung, and Blood Institute (NHLBI)</li>
+                <li>National Institute of Mental Health (NIMH)</li>
+              </ul>
+
+              <p class="credibility-note">
+                Educational content only. If sleep difficulties persist for more
+                than three months or affect daily functioning, consult campus
+                health services.
+              </p>
+            </section>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Full Article Detail View -->
+      <section id="article-detail-view" hidden></section>
+    </main>
+
+    <!-- Bookmark Toast Notification -->
+    <div
+      id="toast-notification"
+      class="toast-notification"
+      role="status"
+      aria-live="polite"
+      hidden
+    ></div>
+
+    <script type="module" src="advice.js"></script>
+  </body>
+</html>
