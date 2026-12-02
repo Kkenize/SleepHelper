@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sleep Resources | SleepWell @ BC</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="resources.css">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+  <main class="container resources-page">
+    <section class="hero resources-hero">
+      <div class="hero-content">
+        <h1>Sleep Resources</h1>
+        <p>Browse calming sounds, quiet visuals, and simple exercises to help you wind down.</p>
+      </div>
+    </section>
+    <div class="resources-layout">
+      <aside class="filter-panel" aria-label="Filter resources">
+        <h2>Filter Resources</h2>
+        <label for="resource-search">Search</label>
+        <input type="search" id="resource-search" placeholder="Search resources...">
+        <fieldset>
+          <legend>Duration</legend>
+          <label><input type="checkbox" name="length" value="short"> Under 10 min</label>
+          <label><input type="checkbox" name="length" value="medium"> 10–20 min</label>
+          <label><input type="checkbox" name="length" value="long"> Over 20 min</label>
+        </fieldset>
+        <fieldset>
+          <legend>Mood</legend>
+          <label><input type="checkbox" name="mood" value="Relaxing"> Relaxing</label>
+          <label><input type="checkbox" name="mood" value="Wind Down"> Wind Down</label>
+          <label><input type="checkbox" name="mood" value="Stress Relief"> Stress Relief</label>
+        </fieldset>
+        <button type="button" id="clear-filters" class="button secondary small-button">Clear Filters</button>
+      </aside>
+      <section class="library-panel" aria-label="Resource library">
+        <div class="category-tabs" role="group" aria-label="Resource type">
+          <button type="button" class="category-tab active" data-category="all" aria-pressed="true">All</button>
+          <button type="button" class="category-tab" data-category="audio" aria-pressed="false">Audio</button>
+          <button type="button" class="category-tab" data-category="video" aria-pressed="false">Video</button>
+          <button type="button" class="category-tab" data-category="nature" aria-pressed="false">Nature Sounds</button>
+          <button type="button" class="category-tab" data-category="meditation" aria-pressed="false">Meditation</button>
+          <button type="button" class="category-tab" data-category="playlist" aria-pressed="false">Playlists</button>
+        </div>
+        <div class="library-toolbar">
+          <p id="results-count" role="status"></p>
+          <label for="sort-resources">Sort by:
+            <select id="sort-resources"><option value="featured">Featured</option><option value="title">Title A–Z</option><option value="duration">Shortest first</option></select>
+          </label>
+        </div>
+        <div id="resources-grid" class="library-grid"></div>
+        <p id="empty-message" hidden>No resources match your filters. Try clearing your selections.</p>
+      </section>
+      <aside class="exam-panel">
+        <h2>Recommended for Exam Week</h2>
+        <p>Short, easy-to-access content for busy, high-stress evenings.</p>
+        <div id="exam-recommendations"></div>
+        <button type="button" id="exam-collection" class="button primary">Explore Exam Week Collection →</button>
+      </aside>
+    </div>
+    <section id="player-section" class="player-section" hidden aria-labelledby="player-title" tabindex="-1">
+      <div class="player-topline">
+        <h2 id="player-section-heading">Resource Player</h2>
+        <button type="button" id="close-player" class="button secondary small-button">Back to Resources ×</button>
+      </div>
+      <div class="player-main">
+        <div class="player-art-column">
+          <img id="player-art" src="images/nature.jpg" alt="Night landscape artwork">
+          <audio id="audio-player" controls loop preload="none" hidden></audio>
+          <video id="video-player" controls playsinline loop preload="metadata" hidden></video>
+        </div>
+        <div class="player-information">
+          <span id="player-type" class="resource-type audio">Audio</span>
+          <h3 id="player-title">Calming Nature Sounds</h3>
+          <p id="player-description"></p>
+          <p id="player-demo-note" class="demo-note">Demo content: short recordings loop for continuous listening.</p>
+          <div class="player-actions">
+            <button type="button" id="save-resource" class="button primary">♡ Save Resource</button>
+            <button type="button" id="add-routine" class="button secondary">+ Add to Bedtime Routine</button>
+          </div>
+          <p id="player-feedback" role="status"></p>
+          <div class="player-benefits"><h4>About this resource</h4><p>Try this resource if its sounds or visuals feel calming to you. Individual preferences differ, and it is not a medical treatment.</p></div>
+        </div>
+      </div>
+      <h3 class="related-heading">Related Resources</h3>
+      <div id="related-resources" class="related-grid"></div>
+    </section>
+  </main>
+  <script type="module" src="resources.js"></script>
+</body>
+</html>
