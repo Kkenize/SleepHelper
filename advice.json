@@ -1,0 +1,205 @@
+{
+  "quickTips": [
+    {
+      "id": "qt-1",
+      "category": "Consistent Habits",
+      "tip": "Anchor your wake-up time within a 30-minute window every day—even on weekends—to keep your body clock steady.",
+      "source": "Centers for Disease Control and Prevention (CDC)"
+    },
+    {
+      "id": "qt-2",
+      "category": "Exam Stress",
+      "tip": "Write down tomorrow's top three tasks on paper 30 minutes before bed so your brain stops rehearsing them.",
+      "source": "Journal of Experimental Psychology"
+    },
+    {
+      "id": "qt-3",
+      "category": "Sleep Environment",
+      "tip": "Keep your room cool (around 60–67°F / 15–19°C), dark, and quiet to support deeper sleep stages.",
+      "source": "American Academy of Sleep Medicine (AASM)"
+    },
+    {
+      "id": "qt-4",
+      "category": "Evening Habits",
+      "tip": "Cut off caffeine at least 8 hours before bedtime—afternoon iced coffee can still block sleep signals at midnight.",
+      "source": "American Academy of Sleep Medicine (AASM)"
+    },
+    {
+      "id": "qt-5",
+      "category": "Screen Wind-Down",
+      "tip": "Dim overhead lights and put devices away 30–60 minutes before sleep to let natural melatonin rise.",
+      "source": "NIH National Heart, Lung, and Blood Institute"
+    },
+    {
+      "id": "qt-6",
+      "category": "Bed Association",
+      "tip": "If you are awake and tossing for more than 20 minutes, step out of bed and read something calm in dim light until sleepy.",
+      "source": "AASM Cognitive Behavioral Therapy for Insomnia (CBT-I)"
+    }
+  ],
+  "articles": [
+    {
+      "id": "bedtime-routines",
+      "title": "Developing Healthier Bedtime Routines",
+      "topic": "Bedtime Routines",
+      "readTime": "4 min read",
+      "source": "American Academy of Sleep Medicine (AASM)",
+      "keyTakeaway": "A predictable 30–60 minute wind-down routine acts as a behavioral cue that lowers physiological arousal and prepares the brain for sleep.",
+      "sections": [
+        {
+          "heading": "Why a Wind-Down Buffer Matters for Students",
+          "paragraphs": [
+            "Going straight from intense studying, bright laptop screens, or stressful messages into bed leaves your nervous system in an alert state. Sleep specialists recommend creating a consistent transition period between daytime work and sleep.",
+            "When you repeat the same low-stimulation steps each night, your brain begins associating those cues with drowsiness."
+          ]
+        },
+        {
+          "heading": "A Practical 45-Minute Bedtime Routine",
+          "steps": [
+            "45 minutes before bed: Close textbooks, laptops, and coursework tabs for the night.",
+            "35 minutes before bed: Dim room lighting and complete basic hygiene tasks (washing up, brushing teeth, setting out tomorrow's clothes).",
+            "20 minutes before bed: Engage in a quiet, screen-free activity such as light fiction reading, gentle stretching, or listening to calm audio.",
+            "Lights out: Get into bed only when you feel genuinely sleepy rather than forcing sleep early."
+          ]
+        },
+        {
+          "heading": "Keep Your Bed Reserved for Sleep",
+          "bullets": [
+            "Avoid studying, attending virtual lectures, or scrolling social media in bed whenever possible.",
+            "Strengthening the mental link between your bed and rest reduces conditioned alertness at night."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam-stress",
+      "title": "Managing Exam Stress at Night",
+      "topic": "Exam Stress",
+      "readTime": "5 min read",
+      "source": "Journal of Experimental Psychology & AASM",
+      "keyTakeaway": "Sleep consolidates memory and problem-solving; sacrificing sleep to cram often reduces exam recall the next day.",
+      "sections": [
+        {
+          "heading": "Why Late-Night Cramming Backfires",
+          "paragraphs": [
+            "During deep non-REM and REM sleep, your brain actively organizes and strengthens newly learned material. Pulling all-nighters or cutting sleep short impairs focus, working memory, and emotional regulation during exams.",
+            "Pre-exam anxiety often triggers 'cognitive arousal'—replaying formulas, worrying about grades, or mentally listing unfinished tasks."
+          ]
+        },
+        {
+          "heading": "Evidence-Based Strategies to Quiet Racing Thoughts",
+          "bullets": [
+            "Try a 5-Minute Worry & Task Dump: Research shows writing a specific to-do list for tomorrow helps students fall asleep faster than writing about completed tasks, because it offloads unfinished mental loops.",
+            "Set a Hard Study Cutoff: Choose a clear stop time at least 45–60 minutes before bed so your mind has space to decompress.",
+            "Reframe Middle-of-the-Night Waking: Remind yourself that resting quietly with eyes closed still conserves energy and lowers stress hormones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breathing-478",
+      "title": "4–7–8 Breathing Technique",
+      "topic": "Relaxation",
+      "readTime": "3 min read",
+      "source": "National Center for Complementary and Integrative Health (NCCIH)",
+      "interactiveBreathing": true,
+      "keyTakeaway": "Slow, paced breathing with an extended exhale stimulates the vagus nerve and shifts the body from 'fight-or-flight' toward relaxation.",
+      "sections": [
+        {
+          "heading": "How the 4–7–8 Pattern Works",
+          "paragraphs": [
+            "When you feel anxious before bed, breathing tends to become shallow and rapid. Extending your exhale longer than your inhale slows your heart rate and signals physical safety to your nervous system."
+          ]
+        },
+        {
+          "heading": "Step-by-Step Instructions",
+          "steps": [
+            "Sit comfortably or lie flat in bed with your shoulders relaxed.",
+            "Exhale completely through your mouth to empty your lungs.",
+            "Close your mouth and inhale quietly through your nose for 4 seconds.",
+            "Hold your breath gently for 7 seconds without straining.",
+            "Exhale slowly and steadily through your mouth for 8 seconds.",
+            "Repeat for up to 4 full cycles. If holding for 7 seconds feels uncomfortable, shorten the count proportionally (for example, 3–4–6)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-avoid",
+      "title": "What to Avoid Before Bed",
+      "topic": "Sleep Habits",
+      "readTime": "4 min read",
+      "source": "Centers for Disease Control and Prevention (CDC)",
+      "keyTakeaway": "Common late-afternoon and evening habits can fragment sleep architecture even if you feel tired enough to fall asleep.",
+      "sections": [
+        {
+          "heading": "Substances and Timing",
+          "bullets": [
+            "Late Caffeine: Caffeine has a half-life of roughly 5–7 hours. Energy drinks, coffee, matcha, and caffeinated sodas consumed in the afternoon can reduce deep sleep later that night.",
+            "Nicotine and Alcohol: Both act as sleep disruptors—alcohol may make you feel drowsy initially, but it fragments REM sleep and causes early-morning awakenings."
+          ]
+        },
+        {
+          "heading": "Evening Behaviors That Delay Sleep",
+          "bullets": [
+            "Bright Blue-Enriched Screens: Phone and laptop screens close to the face suppress melatonin secretion and keep the brain engaged.",
+            "Heavy or Spicy Meals Right Before Bed: Large late-night meals increase core body temperature and can cause indigestion or reflux when lying down.",
+            "Long Late-Afternoon Naps: Napping after 3:00 PM or for longer than 30 minutes reduces the 'sleep drive' needed to fall asleep at bedtime."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reset-schedule",
+      "title": "How to Reset Your Sleep Schedule",
+      "topic": "Sleep Habits",
+      "readTime": "5 min read",
+      "source": "NIH National Heart, Lung, and Blood Institute (NHLBI)",
+      "keyTakeaway": "Your circadian clock responds most reliably to consistent wake times and morning daylight exposure rather than forcing an early bedtime.",
+      "sections": [
+        {
+          "heading": "Why You Cannot Force Instant Sleep",
+          "paragraphs": [
+            "After late nights during midterms or weekend sleep-ins, trying to go to bed three hours earlier than usual often leads to lying awake frustrated. Resetting your internal clock works best gradually."
+          ]
+        },
+        {
+          "heading": "4 Steps to Realign Your Body Clock",
+          "steps": [
+            "Fix Your Wake-Up Time First: Choose a realistic target wake time and stick to it every morning, even if you slept poorly the night before.",
+            "Get Outdoor Morning Light: Spend 15–30 minutes in natural daylight within an hour of waking to halt melatonin production and anchor your circadian rhythm.",
+            "Shift Bedtime Gradually: Move your bedtime earlier by 15–30 minutes every 2 to 3 nights until you reach your target window.",
+            "Dim Lights After Sunset: Lower room brightness in the evening so your body begins releasing melatonin on schedule."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seek-support",
+      "title": "When to Seek More Support",
+      "topic": "Support",
+      "readTime": "4 min read",
+      "source": "National Institute of Mental Health (NIMH) & AASM",
+      "keyTakeaway": "Self-guided sleep habits are helpful for mild or temporary stress, while persistent insomnia or severe anxiety responds well to professional care.",
+      "sections": [
+        {
+          "heading": "Signs It May Be Time to Talk to a Professional",
+          "bullets": [
+            "Difficulty falling or staying asleep occurs at least three nights per week for three months or longer.",
+            "Daytime fatigue regularly interferes with attending classes, concentrating, driving, or completing coursework.",
+            "Bedtime anxiety, panic symptoms, or persistent low mood feel overwhelming or unmanageable on your own.",
+            "A roommate notices loud snoring, gasping, or pauses in breathing during sleep, or you experience irresistible urges to move your legs at night."
+          ]
+        },
+        {
+          "heading": "Where Students Can Start",
+          "bullets": [
+            "University Counseling Services: Can help with stress management, anxiety, and evidence-based behavioral approaches like Cognitive Behavioral Therapy for Insomnia (CBT-I).",
+            "Campus Health Services or Primary Care: Can evaluate physical contributors such as vitamin deficiencies, medication side effects, or circadian rhythm disorders.",
+            "Academic Advisors or Dean of Students Office: If acute health or sleep crises are impacting exams, reach out early to discuss academic support options."
+          ]
+        }
+      ]
+    }
+  ]
+}
