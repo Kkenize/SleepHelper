@@ -134,7 +134,7 @@ h1, h2, h3, p {
             rgba(102, 90, 170, 0.85),
             rgba(130, 114, 190, 0.2)
         ),
-        url("images/hero.jpg");
+        url("../images/hero.jpg");
 
     background-color: #9482c5;
     background-position: center;
@@ -330,17 +330,17 @@ h1, h2, h3, p {
 
 .nature {
     background-color: #244366;
-    background-image: url("images/nature.jpg");
+    background-image: url("../images/nature.jpg");
 }
 
 .relaxation {
     background-color: #a18bc8;
-    background-image: url("images/relaxation.jpg");
+    background-image: url("../images/relaxation.jpg");
 }
 
 .music {
     background-color: #293664;
-    background-image: url("images/music.jpg");
+    background-image: url("../images/music.jpg");
 }
 
 .duration {

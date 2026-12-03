@@ -449,7 +449,7 @@ detailView.addEventListener("click", (event) => {
 });
 
 // Initialize Page Data
-fetch("advice.json")
+fetch("data/advice.json")
   .then((response) => response.json())
   .then((data) => {
     quickTips = data.quickTips || [];

@@ -4,7 +4,7 @@ renderNavbar("community.html");
 
 let discussions = [];
 let selectedTopic = "all";
-fetch("discussions.json")
+fetch("data/discussions.json")
     .then(response => response.json())
     .then(data => {
         discussions = data;
