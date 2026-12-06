@@ -97,7 +97,6 @@ function renderAdviceCard(article) {
             </div>
 
             <h3 class="advice-card-title">${article.title}</h3>
-            <p class="advice-card-summary">${article.summary}</p>
 
             <div class="advice-source-line">
                 Credible Source: <strong>${article.source}</strong>
