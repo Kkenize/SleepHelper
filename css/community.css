@@ -393,12 +393,26 @@
 }
 
 #like-button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
     background: none;
     border: none;
     padding: 0;
     color: var(--primary);
     font-family: inherit;
     font-size: 14px;
+    cursor: pointer;
+}
+
+#like-button .icon {
+    width: 20px;
+    height: 20px;
+    fill: none;
+}
+
+#like-button.liked .icon {
+    fill: currentColor;
 }
 
 
@@ -516,6 +530,23 @@
 
 .reply-card .message-content {
     margin-bottom: 0;
+}
+
+.discussion-likes,
+.discussion-replies {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.discussion-footer .icon {
+    width: 20px;
+    height: 20px;
+    fill: none;
+}
+
+.discussion-likes.liked .icon {
+    fill: currentColor;
 }
 
 /* Detail View Responsive Design */

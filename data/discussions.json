@@ -7,6 +7,7 @@
         "author": "Anonymous Student",
         "time": "2 hours ago",
         "likes": 8,
+        "liked": false,
         "replies": [
             {
                 "id": 1,
@@ -30,6 +31,7 @@
         "author": "Anonymous Student",
         "time": "5 hours ago",
         "likes": 15,
+        "liked": false,
         "replies": [
             {
                 "id": 1,
@@ -47,6 +49,7 @@
         "author": "Anonymous Student",
         "time": "1 day ago",
         "likes": 10,
+        "liked": false,
         "replies": []
     }
 ]
