@@ -30,11 +30,13 @@ function renderDiscussion(item) {
             <p class="discussion-text">${item.content}</p>
 
             <div class="discussion-footer">
-                <span class="discussion-likes">
+                <span class="discussion-likes ${item.liked ? "liked" : ""}">
+                    ${icon("heart")}
                     ${item.likes} Likes
                 </span>
 
                 <span class="discussion-replies">
+                    ${icon("message-circle")}
                     ${item.replies.length} Replies
                 </span>
             </div>
@@ -180,6 +182,7 @@ function createDiscussion(title, topic, content) {
         author: "Anonymous Student",
         time: "Just now",
         likes: 0,
+        liked: false,
         replies: []
     };
 }
@@ -246,11 +249,13 @@ function renderDiscussionDetails(item) {
 
             <div class="discussion-footer">
                 <button type="button" id="like-button">
-                    ${item.likes} Likes
+                    ${icon("heart")}
+                    <span id="like-count">${item.likes} Likes</span>
                 </button>
 
-                <span id="reply-count">
-                    ${item.replies.length} Replies
+                <span class="discussion-replies">
+                    ${icon("message-circle")}
+                    <span id="reply-count">${item.replies.length} Replies</span>
                 </span>
             </div>
 
@@ -329,6 +334,7 @@ function openDiscussion(id) {
     detailView.hidden = false;
 
     detailView.innerHTML = renderDiscussionDetails(currentDiscussion);
+    updateLikeButton();
     renderReplies(currentDiscussion.replies);
 
 }
@@ -378,6 +384,27 @@ function updateReplyCount() {
         `Replies (${count})`;
 }
 
+function toggleLike() {
+    if (currentDiscussion.liked) {
+        currentDiscussion.likes--;
+        currentDiscussion.liked = false;
+    } else {
+        currentDiscussion.likes++;
+        currentDiscussion.liked = true;
+    }
+
+    updateLikeButton();
+}
+
+function updateLikeButton() {
+    const likeButton = document.querySelector("#like-button");
+    const likeCount = document.querySelector("#like-count");
+
+    likeCount.textContent = `${currentDiscussion.likes} Likes`;
+
+    likeButton.classList.toggle("liked", currentDiscussion.liked);
+}
+
 detailView.addEventListener("submit", e => {
     if (e.target.id === "reply-form") {
         handleReplySubmit(e);
@@ -394,8 +421,13 @@ function closeDiscussion() {
 // Back Button Event
 detailView.addEventListener("click", e => {
     const backButton = e.target.closest("#back-to-community");
+    const likeButton = e.target.closest("#like-button");
 
     if (backButton) {
         closeDiscussion();
+    }
+
+    if (likeButton) {
+        toggleLike();
     }
 });
