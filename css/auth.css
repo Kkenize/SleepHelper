@@ -1,0 +1,235 @@
+/* Authentication Page Layout */
+
+.auth-container {
+    min-height: calc(100vh - 90px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 480px;
+    padding: 36px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: 0 8px 30px rgba(40, 30, 80, 0.08);
+    text-align: center;
+}
+
+.auth-card [hidden] {
+    display: none !important;
+}
+
+.auth-card h1 {
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.auth-description {
+    color: #6b6580;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+
+/* Login Icon */
+
+.auth-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 24px;
+    background-color: var(--lavender);
+    color: var(--primary);
+    border-radius: 24px;
+}
+
+.auth-icon .icon {
+    width: 42px;
+    height: 42px;
+}
+
+
+/* Google Login Button */
+
+.google-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #dadce0;
+    border-radius: 12px;
+    background-color: white;
+    color: #3c4043;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.google-button:hover {
+    background-color: #f8f9fa;
+    border-color: #b9b9c0;
+}
+
+.google-button:disabled,
+.logout-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-notice {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #6b6580;
+    line-height: 1.6;
+}
+
+.auth-message {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #b13b48;
+    margin-top: 12px;
+}
+
+.auth-message:empty {
+    display: none;
+}
+
+
+/* Profile Page */
+
+.profile-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 110px;
+    height: 110px;
+    margin: 20px auto;
+    border: 4px solid var(--lavender);
+    border-radius: 50%;
+    background-color: var(--lavender);
+    overflow: hidden;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-avatar .icon {
+    width: 52px;
+    height: 52px;
+    color: var(--primary);
+}
+
+#profile-name {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.profile-email {
+    color: #6b6580;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.membership-label {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 8px 14px;
+    background-color: var(--lavender);
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 20px;
+}
+
+
+/* Account Information */
+
+.profile-information {
+    margin: 28px 0;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    text-align: left;
+}
+
+.profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-field:first-child {
+    padding-top: 0;
+}
+
+.profile-field:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.profile-field span {
+    color: #6b6580;
+    font-size: 13px;
+}
+
+.profile-field strong {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.verified-label {
+    color: #32805b;
+}
+
+
+/* Navigation Buttons */
+
+.logout-button {
+    width: 100%;
+    border: none;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 22px;
+    color: var(--primary);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+    .auth-container {
+        padding: 24px 16px;
+    }
+
+    .auth-card {
+        padding: 28px 20px;
+    }
+
+    .auth-card h1 {
+        font-size: 24px;
+    }
+}
